@@ -1,0 +1,32 @@
+body {
+    color: yellow;
+    background: chocolate
+}
+
+.heading {
+    width: 80%;
+    font-size: 22px;
+}
+
+.name_of_persons, #result_person_name, #result_person_accuracy
+ {
+    color: midnightblue;
+}
+
+#camera{
+    border: 2px dashed greenyellow;
+    width: 350px;
+    height: 300px;
+}
+
+.btn-info {
+    background-color: red;
+    box-shadow: 15px 24px 30px burlywood;;
+    padding: 14px;
+}
+
+.btn-success {
+    background-color: bisque;
+    box-shadow: 15px 45px 40px brown;;
+    padding: 21px;
+}
